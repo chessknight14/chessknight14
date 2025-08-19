@@ -1,6 +1,6 @@
-## Hi there 👋
 
-<h3>Aspiring web and game devlo</h3>
+<h3>Aspiring web and game developer</h3>
+<h4>Currently practicing</h4>
 <ul>
   <li>HTML & CSS</li>
   <li>Javascript</li>
